@@ -17,7 +17,7 @@ TEMPLATE_PATH = "Weather Monitoring SAMPLE.xlsm"
 
 # Cấu hình trang web
 st.set_page_config(page_title="Weather Report", page_icon="🌤️")
-st.title("🌤️ Báo Cáo Thời Tiết Tự Động Dự Án TVP ")
+st.title("🌤️ Báo Cáo Thời Tiết Tự Động Dự Án TVP @@@ ")
 
 # --- GIAO DIỆN NHẬP LIỆU ---
 st.markdown("### 1. Nhập thông tin thời gian")
